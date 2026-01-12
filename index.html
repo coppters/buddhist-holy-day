@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ปฏิทินวันพระ 2569 (2026) — Thailand</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <h1>🪷 ปฏิทินวันพระ 2569 (ค.ศ. 2026)</h1>
+      <p>Thailand • วันพระ (อุโบสถ) + วันสำคัญทางพุทธศาสนา</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls">
+      <input id="search" type="text" placeholder="ค้นหา… เช่น มาฆบูชา, วิสาขบูชา, ออกพรรษา" />
+
+      <select id="month"></select>
+
+      <select id="type">
+        <option value="">ทั้งหมด</option>
+        <option value="uposatha">วันพระ (Uposatha)</option>
+        <option value="festival">วันสำคัญ</option>
+      </select>
+
+      <button id="reset" type="button">Reset</button>
+    </section>
+
+    <section class="summary">
+      <div id="count"></div>
+      <div class="hint">Tip: คลิกการ์ดเพื่อคัดลอกวันที่ (YYYY-MM-DD)</div>
+    </section>
+
+    <section id="list" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <small>
+        Dataset: ปฏิทินวันพระ 2569 (Thai PBS NOW). (วันพระขึ้นกับจันทรคติ อาจต่างกันเล็กน้อยตามสำนัก/ท้องถิ่น)
+      </small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
